@@ -12,3 +12,5 @@ logs
 *.log
 temp
 tmp
+./pm2
+.gemini
